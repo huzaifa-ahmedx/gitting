@@ -1,3 +1,7 @@
 App is wroking
 Database is working
+<<<<<<< HEAD
 Emergency Fix
+=======
+new update rebase
+>>>>>>> feature/login/new
